@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: ms-gpeds
+
+server:
+  port: 8081
